@@ -20,5 +20,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: insight-apk
-          path: build/apk/app-release.apk
+          path: build/apk/*.apk
+          
           
