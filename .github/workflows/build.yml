@@ -16,7 +16,7 @@ jobs:
           distribution: "temurin"
           java-version: "17"
       - run: pip install flet==0.27.6
-      - run: flet build apk --project "INSIGHT Calculator" --org "com.insight.calc" --yes
+      - run: flet build apk --project "INSIGHT Calculator" --org "com.insight.calc" 
       - uses: actions/upload-artifact@v4
         with:
           name: insight-apk
